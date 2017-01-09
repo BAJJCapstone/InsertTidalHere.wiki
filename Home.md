@@ -1,5 +1,5 @@
 ##### Welcome to the InsertTidalHere wiki! 
 ###### Jason Cain, Alex Krisiewicz, Jordan Green, William Timson
 
-+ Useful Links
++ [Useful Links](https://github.com/BAJJCapstone/InsertTidalHere/wiki/Useful-Links)
 + Report Links
