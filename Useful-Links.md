@@ -4,6 +4,6 @@ For source management (journal articles and whatnot):
 
 Location of tidal data: 
 [NOAA](https://tidesandcurrents.noaa.gov/)
-
+[NOAA Glossary](https://shoreline.noaa.gov/glossary.html)
 Types of tidal devices:
 [EMEC] (http://www.emec.org.uk/marine-energy/tidal-devices/)
