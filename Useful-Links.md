@@ -11,4 +11,5 @@ Types of tidal devices:
 [EMEC] (http://www.emec.org.uk/marine-energy/tidal-devices/)
 
 Analysis:
-[The Analysis of Tidal Stream Power] (http://site.ebrary.com/lib/northeastern/reader.action?docID=10300678)
+-[The Analysis of Tidal Stream Power] (http://site.ebrary.com/lib/northeastern/reader.action?docID=10300678)
+-[Homemade Tidal Readings] (http://www.crahouston.com/wp-content/uploads/2015/05/Stephen-Blaskey-Calculating-Tidal-Datums-REV.pdf)
