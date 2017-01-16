@@ -1,3 +1,7 @@
+Why we matter
+
++ <http://www.prnewswire.com/news-releases/wave-and-tidal-energy-market---global-industry-analysis-size-share-growth-trends-and-forecast-2016---2024-300311458.html>
+
 Current (heh) Tidal Energy Developers
 
 + <http://www.emec.org.uk/marine-energy/tidal-developers/>
