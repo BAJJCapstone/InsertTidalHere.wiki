@@ -2,6 +2,13 @@ Why we matter
 
 + <http://www.prnewswire.com/news-releases/wave-and-tidal-energy-market---global-industry-analysis-size-share-growth-trends-and-forecast-2016---2024-300311458.html>
 
+Our Competition
+
++ <http://slrconsulting.com/na/services/wave-tidal-energy>
++ <http://www.jbaconsulting.com/wave-energy/tidal-energy>
++ <http://maritimetidal.com/home/>
++ <http://www.sgurrenergy.com/technologies/wave-and-tidal/>
+
 Current (heh) Tidal Energy Developers
 
 + <http://www.emec.org.uk/marine-energy/tidal-developers/>
