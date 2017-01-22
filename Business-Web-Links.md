@@ -9,6 +9,10 @@ Our Competition
 + <http://maritimetidal.com/home/>
 + <http://www.sgurrenergy.com/technologies/wave-and-tidal/>
 
+Our Soon to be Besties
+
++ <http://www.mreconewengland.org/>
+
 Current (heh) Tidal Energy Developers
 
 + <http://www.emec.org.uk/marine-energy/tidal-developers/>
