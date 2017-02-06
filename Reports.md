@@ -1,5 +1,5 @@
 - [Mentor Memo (Due January 16th)](https://www.overleaf.com/7676717rjhrbqngvkxw#/26884568/)
 - [Problem Statement Memo (Due January 30th)](https://www.overleaf.com/7792422mzwmnkqvfctx#/27371730/)
-- Business Report (Due February 27th)
+- Business Report (Due February 16th)
 - Technical Report (Due March 20th)
 - [Final Report (Due April 17th)](https://www.overleaf.com/7804896gbycmhghzpjp#/27423389/)
