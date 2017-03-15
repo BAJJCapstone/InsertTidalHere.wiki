@@ -13,3 +13,6 @@ Types of tidal devices:
 Analysis:
 - [The Analysis of Tidal Stream Power] (http://site.ebrary.com/lib/northeastern/reader.action?docID=10300678)
 - [How to Take Your Own Tidal Readings & Analysis] (http://www.crahouston.com/wp-content/uploads/2015/05/Stephen-Blaskey-Calculating-Tidal-Datums-REV.pdf)
+
+This will not go on Mendeley so:
+https://www.ecn.nl/fileadmin/ecn/units/wind/docs/dowec/2003-EWEC-O_M.pdf
